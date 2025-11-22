@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio11-PDF</title>
+    <style>
+        #dynamicList {
+            list-style: none;
+            padding: 0;
+            width: 300px;
+            margin: 20px auto;
+            border: 1px solid #ddd;
+        }
+        #dynamicList li {
+            padding: 10px;
+            margin: 5px 0;
+            background-color: #f9f9f9;
+            cursor: pointer; 
+            transition: background-color 0.2s;
+        }
+        #dynamicList li:hover {
+            background-color: #ffe0e0;
+        }
+        .info {
+            text-align: center;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <h2>Delegación de Eventos: Eliminar al Clic</h2>
+    <p class="info">Haz clic sobre cualquier elemento de la lista para eliminarlo.</p>
+    <ul id="dynamicList">
+        <li>Tarea 1: Click para eliminar </li>
+        <li>Tarea 2: Click para eliminar </li>
+        <li>Tarea 3: Click para eliminar </li>
+        </ul>
+    <script src="Ejercicio09.js"></script>
+</body>
+</html>

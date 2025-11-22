@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio09-PDF</title>
+    <style>
+        #galleryContainer{
+            width: 80%;
+            max-width: 600px;
+            margin: 20px auto;
+            text-align: center;
+        }
+        #mainImageContainer{
+            border: 1px solid #ccc;
+            margin-bottom: 20px;
+            min-width: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f0f0f0;
+        }
+        #mainImage{
+            width: 100%;
+            height: auto;
+            display: none;
+            border: 1px solid #eee;
+        }
+        #singleThumbnail{
+            width: 150px; 
+            height: 150px;
+            object-fit: cover;
+            border: 3px solid #ccc;
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+        #singleThumbnail:hover {
+            border-color: royalblue;
+        }
+    </style>
+</head>
+<body>
+    <div id="galleryContainer">
+        <h2>Imagen</h2>
+        <div id="mainImageContainer">
+            <p id="placeholderText">Haz click en la miniatura</p>
+            <img id="mainImage"src="images/image1.jpg" alt="Imagen Grande">
+        </div>
+        <div id="thumbnailWrapper">
+            <img id="singleThumbnail"src="images/image1.jpg" data-full-src="images/image1.jpg"alt="haz click para ver mas grande">
+        </div>
+    </div>
+    <script src="Ejercicio07.js"></script>
+</body>
+</html>
